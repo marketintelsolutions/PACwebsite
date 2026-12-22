@@ -115,11 +115,12 @@ const Navbar = ({
                 />
               </span>
             </div>
-            <div className="item border">
-              <p>
-                <Translate>Join Us</Translate>
-              </p>
-              <span
+            <div className="item ">
+
+              <a target="_blank" href="https://careers.panafricancapitalholdings.com/" onClick={() => setDropdown(false)}>
+                <Translate>Career</Translate>
+              </a>
+              {/* <span
                 onClick={(e) => toggleDropdown(e, joinUs)}
                 className="portfolio-arrow"
               >
@@ -128,7 +129,7 @@ const Navbar = ({
                   alt="arrowDownFill"
                   className="portfolio-arrow"
                 />
-              </span>
+              </span> */}
             </div>
             <div className="item">
               <Link to="/csr" onClick={() => setDropdown(false)}>
