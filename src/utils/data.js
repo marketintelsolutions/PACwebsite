@@ -174,6 +174,7 @@ export const footer = [
       // { link: "/resources/newsletter", text: "newsletter" },
       { link: "/resources/newsletter", text: "get brochure", brochure: true },
       { link: "/joinus/vendor", text: "vendor reg portal" },
+      { link: "/joinus/alumni", text: "PAC Alumni Network" },
     ],
   },
   {
@@ -517,7 +518,7 @@ export const healthcare = [
     heading: "Synergy Health Solutions",
     text: [
       "Synergy Health Solutions Limited is a Mauritius established company with roots in Africa, pioneering healthcare management and infrastructure consultancy firm dedicated to raising the standard of healthcare delivery across Africa.",
-      
+
       "With decades of cumulative leadership experience, we partner with governments and private stakeholders to deliver end-to-end hospital solutions tailored for Africa’s unique healthcare challenges.",
     ],
     link: "https://www.synergyhealthsolutions.org",
